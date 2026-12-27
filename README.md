@@ -9,33 +9,10 @@ A restaurant agent that takes actions with tools, not just a chatbot.
 - Staff dashboard: order status, sales, bookings, complaints
 - English, Urdu and Roman Urdu
 
-## Setup
-You need Python 3.10 or newer and a Gemini API key from Google AI Studio.
-
-1. Install the packages:
-   ```
-   python -m pip install -r requirements.txt
-   ```
-2. Create the `.env` file (Windows: `copy .env.example .env`, macOS/Linux: `cp .env.example .env`).
-3. Open `.env` and add your key:
-   ```
-   GOOGLE_API_KEY=your-key-here
-   STAFF_PIN=1234
-   ```
-4. Start the app:
-   ```
-   python -m streamlit run app.py
-   ```
-
-On Windows, if `python` is not recognized, use `py` instead.
-
-## Project files
-| File | Purpose |
-|---|---|
-| `app.py` | Streamlit screens: chat, menu, kitchen |
-| `agent.py` | AI agent and its tools |
-| `db.py` | Database, order pricing and booking rules |
-| `menu.py` | Restaurant name, menu, prices and tables |
+## Run
+1. `pip install -r requirements.txt`
+2. Copy `.env.example` to `.env` and add your Gemini API key
+3. `streamlit run app.py`
 
 ## Demo script
 1. "4 log hain, budget 3000, kya khayen?"
